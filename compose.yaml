@@ -1,0 +1,11 @@
+name: jeramy-daradal
+services:
+  jeramy-web:
+    image: ghcr.io/calebdaradal/jeramydaradalweb@${IMAGE_DIGEST:?Set IMAGE_DIGEST to the published digest}
+    restart: unless-stopped
+    networks:
+      - proxy_network
+
+networks:
+  proxy_network:
+    external: true

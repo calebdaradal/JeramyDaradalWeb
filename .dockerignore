@@ -1,0 +1,14 @@
+**
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+!tsconfig.json
+!next.config.mjs
+!postcss.config.mjs
+!v0-cms.config.ts
+!.v0-cms/**
+!app/**
+!components/**
+!lib/**
+!public/**
+**/.env*
