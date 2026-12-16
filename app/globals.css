@@ -162,7 +162,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 @media (min-width: 960px) {
   .site-shell { display: grid; grid-template-columns: 244px minmax(0, 1fr); }
   .sidebar { position: sticky; top: 0; display: flex; flex-direction: column; height: 100vh; min-height: 620px; padding: 30px 22px 24px; background: var(--white); border-right: 1px solid var(--blue-line); }
-  .sidebar .wordmark { font-size: 12px; }
+  .sidebar .wordmark { flex-direction: column; align-items: flex-start; font-size: 15px; }
+  .sidebar .wordmark img { aspect-ratio: 1; border-radius: 50%; object-fit: cover; }
   .sidebar-rule { height: 1px; margin: 27px 0 25px; background: var(--blue-line); }
   .sidebar-label { margin: 0 0 13px 7px; color: #91a7ba; font-size: 9px; }
   .side-nav { display: grid; gap: 3px; }

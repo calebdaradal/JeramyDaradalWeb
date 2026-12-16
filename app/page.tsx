@@ -1,4 +1,5 @@
 import { ArrowDown, ArrowRight, ArrowUpRight, BriefcaseBusiness, Code2, Download, GraduationCap, Mail, MapPin, Sparkles } from 'lucide-react'
+import Image from 'next/image'
 import { cms } from '@/lib/cms'
 import { PrototypeCard } from '@/components/prototype-card'
 
@@ -65,7 +66,10 @@ export default async function Page() {
   return (
     <div className="site-shell">
       <aside className="sidebar" aria-label="Site navigation">
-        <a className="wordmark" href="#top" aria-label="Jeramy Daradal home"><span className="monogram">JD</span><span>Jeramy Daradal</span></a>
+        <a className="wordmark" href="#top" aria-label="Jeramy Daradal home">
+          <Image src="/Caleb-Image.png" alt="" width={88} height={88} />
+          <span>Jeramy Daradal</span>
+        </a>
         <div className="sidebar-rule" />
         <p className="sidebar-label">PORTFOLIO</p>
         <nav className="side-nav">
