@@ -1,0 +1,118 @@
+
+
+Computer Science graduate and Full-Stack Developer experienced in 
+Python, JavaScript, TypeScript, backend development, and REST API 
+integration. Skilled in database management, authentication, and 
+software development, with hands-on experience building AI-
+powered applications and evaluating AI-generated code for accuracy, 
+efficiency, and maintainability.
+Jeramy Caleb S. Daradal
++63-9622683998
+jeramydaradal@gmail.com
+Full-Stack Software Developer | Backend 
+Development 
+linkedin.com/in/jeramy-daradal
+Application / Software Developer
+Blackbear Securities - Full-time                                                                                                May 2026 – Present
+Developed the company's corporate website and internal administrative dashboard using React.js, 
+TypeScript, Express.js, and MySQL.
+Worked across the front-end and backend, including REST API endpoints and CRUD functionality for content 
+management, events, and lead acquisition.
+Implemented Microsoft Entra ID Single Sign-On using MSAL in the front-end and backend token validation for 
+protected requests.
+Backend token validation checks the token signature using Microsoft's public keys and verifies audience, 
+tenant, and issuer; user roles are read from token claims.
+Integrated Microsoft Graph API for directory lookups and user information retrieval.
+Disabled the previous username and password login so Microsoft handles sign-in, passwords, resets, and 
+MFA.
+Implemented request validation and error handling.
+Contributed to technical documentation, architecture planning, requirements gathering, and client/project 
+coordination.
+Project Involvement:
+Company Website & Admin Dashboard
+Full-stack development of the company's corporate website and internal management platform.
+PS-ACCESS — Insurance Management Integrated System
+Assisted the senior developer with architecture documentation, requirements gathering, client meetings, 
+and project alignment
+Haulr — Logistics Management System (Ongoing Project)
+Participated in requirements discovery and internal workflow analysis for a platform comprising three 
+web systems and two mobile applications. Current involvement focuses on mapping the client's internal 
+operational processes and planning system workflows.
+Mobile Application Developer                                                                             September 2025 - November 2025
+Inspiro Labs LTD - Project-Based
+Led the end-to-end development of a cross-platform mobile app using Flutter, establishing its foundational 
+architecture, integrating Supabase (PostgreSQL) for backend services, and implementing real-time push 
+notifications via SignalR.
+Engineered reusable custom widgets to streamline UI development across the team, while collaborating 
+closely with UI/UX design team and clients to ensure design fidelity and user-centric functionality.
+Accelerated development in an Agile environment by leveraging AI-assisted tools (Cursor IDE, Vibe 
+Coding), continuously refining features based on QA feedback and evolving client requirements.
+WORK EXPERIENCE
+
+COMPETENCIES
+Generative AI understanding
+Prompt Engineering and Optimization
+AI Workflow Management
+Natural Language Processing understanding
+AI Ethics and Responsible AI Implementation
+Software Quality Assurance
+Software Testing
+Software Development
+Adept in Python for AI/ML and Backend REST APIs
+Experience in React.js, Flutter, and MySQL
+Experience using webhooks
+Experience in integrating OAuth and common 
+authentication processes
+COURSES AND CERTIFICATIONS
+Foundations of Software Testing and Validation
+Generative AI: Prompt Engineering Basics
+Introduction to Artificial Intelligence (AI)
+Python for Data Science, AI & Development
+EDUCATION
+Bachelor of Science in Computer Science
+Siena College of Taytay | March 2025
+Front-end Developer                                                                                                              January 2022 - March 2022
+ImperiaTech IT Solutions - Project-Based 
+Developed React components for their front-end website (CTA, Contact Us, Banner, About Us) using React.js 
+Vite, GitHub, Netlify, and VS Code.
+Front-end Developer                                                                                                                 June 2021 - January 2022
+Klikcamp Inc. - Part-time 
+Developed the front-end website for their Klikcamp LMS information using React.js Vite, GitHub, Netlify, VS 
+Code
+PERSONAL PROJECT
+Casper - Agentic AI Coding Assistant
+Technologies: Python, FastAPI, React.js, Vite, Tauri 2, SQLite, STT/TTS, third-party AI APIs
+Designed and developed an agentic AI coding assistant with real-time, turn-based conversational interaction 
+and task-specific outputs.
+Built a Python FastAPI sidecar backend connected to a React/Vite front-end and Tauri 2 desktop application 
+shell.
+Integrated local speech-to-text (STT) and text-to-speech (TTS), with configurable online STT/TTS services.
+Added support for custom API integrations with third-party AI model providers.
+Used SQLite for local application data storage.
+SKILLS INVENTORY
+Programming - Python, JavaScript, TypeScript, 
+Dart
+Backend - Node.js, Express.js, FastAPI, REST APIs, 
+CRUD, API integration
+Frontend / desktop - React.js, Vite, Flutter, Tauri 2
+Databases - MySQL, PostgreSQL, SQLite
+Authentication / identity - Microsoft Entra ID, 
+MSAL, Microsoft Graph API, token validation, 
+claims-based authorization
+AI / development - AI-assisted development, AI-
+generated code review, prompt engineering, 
+machine learning experience, third-party AI API 
+integration
+Engineering practices - Debugging, request 
+validation, error handling, software testing, code 
+review, technical documentation, requirements 
+analysis
+AI CODE REVIEW AND TECHNICAL COMMUNICATION
+Reviews AI-generated code and checks its logic before implementation.
+Can identify incorrect logic, bugs, and unnecessarily complex implementations.
+Considers data handling and implementation trade-offs, with security-conscious considerations from 
+current work.
+Plans implementation before coding and discusses proposed approaches with an AI assistant.
+Has written technical documentation for work projects.
+Has explained technical implementations to the project manager so information can be relayed to clients.
+Has participated in code reviews and technical discussions.
