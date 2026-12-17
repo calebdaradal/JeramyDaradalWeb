@@ -1,10 +1,9 @@
 ---
-title: Prototype Three
+title: LearnSpace
 status: published
-category: Interface study
-year: '2026'
-description: A placeholder for a focused interface or interaction study. Use this space to describe the design challenge and the prototype outcome.
-tags:
-  - UI design
-  - Prototype
+category: Education
+description: A student workspace for resuming lessons, checking upcoming assignments, and tracking progress across courses.
+screenshot: /LearnSpace.png
+logo: /LearningSpaceLogo.png
+link: https://learnspaceweb.netlify.app/
 ---

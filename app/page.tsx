@@ -2,6 +2,7 @@ import { ArrowDown, ArrowRight, ArrowUpRight, BriefcaseBusiness, Code2, Download
 import Image from 'next/image'
 import { cms } from '@/lib/cms'
 import { PrototypeCard } from '@/components/prototype-card'
+import { PrototypeGallery } from '@/components/prototype-gallery'
 
 const experience = [
   {
@@ -111,13 +112,14 @@ export default async function Page() {
         <section className="featured-work" id="work">
           <div className="featured-top"><div><span className="eyebrow">PERSONAL PROJECT</span><h2>Casper</h2></div><span className="project-mark"><Code2 size={19} /> INDEPENDENT BUILD</span></div>
           <p className="project-subtitle">An agentic AI coding assistant, designed for natural, focused collaboration.</p>
+          <PrototypeGallery title="Casper" images={['/AIASSISTANT.png']} />
           <div className="casper-panel"><div className="casper-copy"><span className="panel-caption">WHAT I BUILT</span><p>A desktop coding companion with real-time, turn-based conversation and task-specific outputs. Python FastAPI powers a React and Vite interface inside a Tauri 2 application.</p></div><div className="casper-copy"><span className="panel-caption">ENGINEERING NOTES</span><p>Local speech-to-text and text-to-speech, optional online providers, custom AI model integrations, and SQLite for local application data.</p></div></div>
           <div className="tech-list"><span>Python</span><span>FastAPI</span><span>React</span><span>Tauri 2</span><span>SQLite</span><span>STT / TTS</span></div>
         </section>
 
         <section className="content-section prototypes-section" id="prototypes">
           <div className="section-heading"><div><span className="eyebrow">EXPERIMENTS & EARLY BUILDS</span><h2>Prototypes</h2></div><span className="section-count">{String(prototypes.length).padStart(2, '0')} PROJECTS</span></div>
-          <p className="section-intro">A space for ideas in progress. Project descriptions and links are placeholders for now.</p>
+          <p className="section-intro">Select a project to open its live prototype or browse its app screenshots.</p>
           <div className="prototype-grid">{prototypes.map((prototype) => <PrototypeCard key={prototype.slug} prototype={{ ...prototype.data, slug: prototype.slug, title: prototype.title }} />)}</div>
         </section>
 

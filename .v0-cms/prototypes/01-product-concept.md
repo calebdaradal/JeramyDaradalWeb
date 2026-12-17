@@ -1,10 +1,9 @@
 ---
-title: Prototype One
+title: Apex Dept.
 status: published
-category: Product concept
-year: '2026'
-description: A placeholder for a product idea in progress. Replace this with a short overview of the problem, approach, and what makes the prototype useful.
-tags:
-  - React
-  - TypeScript
+category: E-commerce
+description: A motorsport-inspired storefront that pairs racing photography with a small collection of streetwear.
+screenshot: /ApexDept.png
+logo: /ApexDeptLogo.png
+link: https://apexdept.netlify.app/
 ---
